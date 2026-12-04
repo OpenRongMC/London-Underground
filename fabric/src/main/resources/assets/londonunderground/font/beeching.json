@@ -2,7 +2,7 @@
 	"providers": [
 		{
 			"type": "ttf",
-			"file": "londonunderground:beeching.ttf",
+			"file": "mtr:noto-sans-semibold.ttf",
 			"size": 9.0,
 			"shift": [
 				0,
