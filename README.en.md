@@ -3,6 +3,13 @@
 [简体中文](./README.md) · English
 
 
+
+> [!NOTE]
+> **Unofficial Third-Party Port / Attribution**: This repository is an unofficial Minecraft **26.3 Fabric** port maintained by **OpenRongMC**, adapted from **[MTR London Underground Addon](https://github.com/cherbert/mtr-london-underground-addon)** (modified: 2026-11 / 2026-12).
+> - **Original Repository**: [https://github.com/cherbert/mtr-london-underground-addon](https://github.com/cherbert/mtr-london-underground-addon)
+> - **Original Authors**: t1NbLu3 / cherbert
+> - **License**: Preserves the upstream **[MIT License](./LICENSE-UPSTREAM-MIT)** and original copyright notice; the OpenRongMC port distribution is published under [GNU GPL-3.0](./LICENSE).
+
 The London Underground addon by t1NbLu3 brings Tube-style stations and tunnels to MTR. Use white or concrete station pieces, stairs, tunnel wiring and signage to recreate a station. Creative tabs separate station and tunnel blocks, signs, and legacy blocks.
 
 ## What changed in the RongMC 26.3 port

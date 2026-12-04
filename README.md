@@ -3,6 +3,13 @@
 简体中文 · [English](./README.en.md)
 
 
+
+> [!NOTE]
+> **非官方第三方移植与来源声明**：本仓库是由 **OpenRongMC** 维护的 Minecraft **26.3 Fabric** 非官方移植版，基于上游项目 **[伦敦地铁扩展 (MTR London Underground Addon)](https://github.com/cherbert/mtr-london-underground-addon)** 二次适配（修改日期：2026-11 / 2026-12）。
+> - **源项目仓库**：[https://github.com/cherbert/mtr-london-underground-addon](https://github.com/cherbert/mtr-london-underground-addon)
+> - **源项目作者**：t1NbLu3 / cherbert
+> - **开源协议**：完整保留上游 **[MIT 协议](./LICENSE-UPSTREAM-MIT)** 与原作者版权声明；OpenRongMC 移植版整体按 [GNU GPL-3.0](./LICENSE) 公开发布。
+
 伦敦地铁扩展由 t1NbLu3 开发，用来搭建伦敦地铁风格的车站和隧道。车站构件包括白色与混凝土站台砖、楼梯、隧道线缆以及不同样式的标识。创造栏按车站与隧道构件、标识和旧方块分组。
 
 ## RongMC 26.3 版本的改动
